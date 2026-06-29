@@ -1,0 +1,14 @@
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\bin\Debug\net10.0\C# for Beginner.exe
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\bin\Debug\net10.0\C# for Beginner.deps.json
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\bin\Debug\net10.0\C# for Beginner.runtimeconfig.json
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\bin\Debug\net10.0\C# for Beginner.dll
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\bin\Debug\net10.0\C# for Beginner.pdb
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\C# for Beginner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\C# for Beginner.AssemblyInfoInputs.cache
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\C# for Beginner.AssemblyInfo.cs
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\C# for Beginner.csproj.CoreCompileInputs.cache
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\C# for Beginner.dll
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\refint\C# for Beginner.dll
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\C# for Beginner.pdb
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\C# for Beginner.genruntimeconfig.cache
+C:\Users\PTK\source\repos\C# for Beginner\C# for Beginner\obj\Debug\net10.0\ref\C# for Beginner.dll
